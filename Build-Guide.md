@@ -1,7 +1,7 @@
 # Lotus58 Build Guide
 
 **Note:**
-This build guide is an based heavily on the build guide present [here](https://github.com/TweetyDaBird/Lotus58/wiki) and has been made specifically for the group buy conducted at rectangles.store. 
+This build guide is an based heavily on the build guide present [here](https://github.com/TweetyDaBird/Lotus58/wiki)
 
 **Warning: Do not connect/disconnect the TRRS cable when the keyboard is connected to the computer or to a power source. This might lead to the keyboard dying.**
 
